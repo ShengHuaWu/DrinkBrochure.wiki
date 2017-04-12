@@ -1,2 +1,2 @@
 ## Table of Contents
-* [Data Schema]()
+* [Schema](https://github.com/ShengHuaWu/DrinkBrochure/wiki/Schema)
