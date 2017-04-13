@@ -1,7 +1,7 @@
 ### Model Data Structure
 ```
 struct Drink {
-    let id: String
+    let drinkID: String
     let createdAt: Date
     let rating: RatingScale // Include notRecommended, mediocre, good, veryGood, and outstanding
     let location: CLLocation
@@ -15,7 +15,7 @@ struct Drink {
 ### Realm Object Schema
 ```
 final class DrinkObject: Object {
-    dynamic var id: String // Primary key
+    dynamic var drinkID: String // Primary key
     dynamic var createdAt: Date
     dynamic var rating: Int
     dynamic var latitude: Double
